@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="EN">
+<head>
+<title>Art & Clothing | Discover Jamaican Culture</title>
+<link rel="preconnect" href="https://fonts.gstatic.com">
+<link href="https://fonts.googleapis.com/css2?family=Charmonman:wght@700&family=Roboto:ital,wght@0,100;0,400;0,500;0,700;1,100;1,300;1,400;1,700&display=swap" rel="stylesheet">
+<style>
+	h1 {
+		font-family: 'Charmonman', cursive;
+		font-weight: 400;
+		font-size: 350%;
+	}
+	p {
+		font-family: 'Roboto', sans-serif;
+		text-align: left;
+		font-size: 150%;
+		font-weight: 400;
+		line-height: 200%;
+		padding: 10px;
+	}
+	ul {
+  font-family: 'Roboto', sans-serif; 
+  font-size: 120%;
+  list-style-type: none;
+  margin: 0;
+  padding: 10px;
+  width: 200px;
+} 
+	li {
+text-align: left;
+margin: 10px;	
+	}
+li a {
+  display: block;
+  background-color: #E81115;
+  color: white;	
+  padding: 4px;	
+
+}
+.item1 {grid-area: header;}
+.item2 {grid-area: nav;}
+.item3 {grid-area: main;}
+.item8 {
+    grid-area: footer;
+    background-color: #176B3A;
+    color: white;
+    padding: 15px;
+}
+.item4 {
+    grid-area: sven;
+    width: 100%;
+}
+
+.item4 img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    display: block;
+}
+.item5 {
+    grid-area: celebration;
+    width: 100%;
+}
+
+.item5 img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    display: block;
+}
+.item6 {grid-area: together;}
+.item7 {
+    grid-area: landscape;
+    opacity: 1;
+}
+
+.item7 img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    opacity: 1;
+}
+  
+    
+
+.grid-container {
+  max-width: 1600px;
+  margin: 10px auto;
+    display: grid;
+grid-template-areas:
+'header header header'
+'nav nav nav'
+'landscape landscape landscape'
+'main main main'
+'sven sven sven'
+'celebration celebration celebration'
+'footer footer footer';
+background-color: #FFF9ED;
+}
+
+.grid-container > div {
+  .item2 ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    background-color: #F4C542;
+}
+
+.item2 li {
+    float: none;
+}
+
+.item2 a {
+    display: block;
+    padding: 10px;
+    background-color: transparent;
+    color: #171717;
+    text-decoration: none;
+    font-family: 'Lato', sans-serif;
+}
+  background-color: rgba(255, 255, 255, 0.8);
+  text-align: center;
+  padding: 0;
+}
+.gallery__img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+/** Media Queries **/
+@media only screen and (max-width: 800px) {
+  .grid-container {
+  margin: 10px auto;
+    display: grid;
+ grid-template-areas:
+'header header header'
+'nav nav nav'
+'landscape landscape landscape'
+'main main main'
+'sven sven sven'
+'footer footer footer';
+  background-color: #2196F3;
+}
+    	ul {
+  list-style-type: none;
+  padding: 10px;
+  width: auto;
+} 
+    li {
+  float: left;
+}
+
+a {
+  display: block;
+  padding: 8px;
+  background-color: #dddddd;
+}
+  } 
+@media only screen and (max-width: 600px) {
+  .grid-container {
+  margin: 10px auto;
+    display: grid;
+  grid-template-areas:
+    'header'
+    'nav'
+    'main'
+    'sven'
+    'olaf'
+    'together'
+    'footer';
+  background-color: #2196F3;
+}
+  }   .item3 h2 {
+    text-align: left;
+}
+</style>
+</head>
+<body>
+<div class="grid-container">
+  <div class="item1"><h1 style="font-family: 'Charmonman', cursive;">Discover Jamaican Culture</h1></div>
+  <div class="item2"><ul>
+  <li><a href="index.html">Home</a></li>
+  <li><a href="history.html">History & Traditions</a></li>
+  <li><a href="food.html">Food & Music</a></li>
+  <li><a href="art.html">Art & Clothing</a></li>
+  </ul></div>
+  <div class="item7">
+    <img src="images/jamaica-landscape.jpg" class="gallery__img" alt="Beautiful Jamaican landscape"/>
+</div>
+<div class="item3">
+    <h2>Jamaican Art & Clothing</h2>
+    <p>
+    Jamaican art reflects the island's history, creativity,
+    and cultural identity. Artists use painting, sculpture,
+    photography, and crafts to express everyday life,
+    traditions, and important experiences. Bright colors,
+    nature, music, and community are common inspirations
+    in Jamaican artwork.
+</p>
+
+<h2>Traditional Clothing & Style</h2>
+
+<p>
+    Jamaican clothing and fashion are known for their
+    colorful patterns, relaxed styles, and cultural influences.
+    Traditional clothing is often worn during celebrations
+    and cultural events. The colors of the Jamaican flag,
+    green, gold, and black, are also commonly seen in
+    clothing and accessories. Fashion is another way
+    Jamaicans express their creativity and identity.
+</p>
+</div>
+<div class="item4">
+    <img src="images/jamaican-art.jpg"
+     class="gallery__img"
+     alt="Colorful Jamaican artwork"/>
+</div>
+
+<div class="item5">
+    <img src="images/jamaican-celebration.jpg"
+     class="gallery__img"
+     alt="Jamaican cultural clothing and celebration"/>
+</div>
+
+<div class="item8">
+    <h6>Discover Jamaican Culture | Celebrating Jamaica's Heritage</h6>
+</div>
